@@ -1,0 +1,32 @@
+[
+    {
+        "descricao": "gasto",
+        "valor": 1000.0,
+        "tipo": "receita",
+        "data": "14/39/2026 H:39"
+    },
+    {
+        "descricao": "10",
+        "valor": 10000.0,
+        "tipo": "receita",
+        "data": "14/40/2026 H:40"
+    },
+    {
+        "descricao": "10",
+        "valor": 100.0,
+        "tipo": "receita",
+        "data": "14/41/2026 H:41"
+    },
+    {
+        "descricao": "1000",
+        "valor": 4.0,
+        "tipo": "receita",
+        "data": "14/44/2026 H:44"
+    },
+    {
+        "descricao": "50",
+        "valor": 4.0,
+        "tipo": "despesa",
+        "data": "14/44/2026 H:44"
+    }
+]
